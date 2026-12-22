@@ -150,6 +150,9 @@
 (syntax
   version: (string) @string.special.symbol)
 
+(edition
+  year: (string) @string.special.symbol)
+
 (escape_sequence) @string.escape
 
 (int_lit) @number
